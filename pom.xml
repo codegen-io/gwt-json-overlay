@@ -52,12 +52,12 @@
     <compile.testing.version>0.19</compile.testing.version>
     <gwt.version>2.10.0</gwt.version>
     <immutables.version>2.9.3</immutables.version>
-    <jackson.version>2.18.3</jackson.version>
-    <jackson.annotations.version>2.18.3</jackson.annotations.version>
+    <jackson.version>2.23.0</jackson.version>
+    <jackson.annotations.version>2.23</jackson.annotations.version>
     <javapoet.version>1.13.0</javapoet.version>
     <jsinterop.version>1.0.2</jsinterop.version>
     <jsinterop.base.version>1.0.0</jsinterop.base.version>
-    <json.version>20231013</json.version>
+    <json.version>20260814</json.version>
     <junit.version>4.13.2</junit.version>
   </properties>
 
